@@ -1,0 +1,56 @@
+
+.App{
+  text-align: center;
+  color: rgb(212, 12, 12);
+  background-color: rgb(226, 215, 234);
+  font-family: 'Gill Sans', 'Gill Sans MT';
+}
+.Samplecomp{
+   text-align: center;
+  color: rgb(91, 113, 12);
+  background-color: rgb(188, 187, 207);
+  font-family: 'Gill Sans', 'Gill Sans MT';
+
+}
+.Menucomp {
+  background-color: rgb(232, 228, 5);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px  rgba (0, 0, 0, 0.1);
+}
+
+.Menucomp-links{
+  display: flex;
+  gap : 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.Menucomp-links a{
+  text-decoration: none;
+}
+
+.Imagecomp{
+  margin: auto;
+}
+
+.photo{
+  height: 500px;
+  width: 500px;
+  margin: 50px;
+  margin-left: 32%;
+}
+
+.Childcomp {
+  text-align: center;
+  color: rgb(82, 212, 12);
+  background-color: rgb(2, 2, 2);
+  font-family: 'Gill Sans', 'Gill Sans MT';
+}
+
+.Secondchildcomp {
+  text-align: center;
+  color: rgb(251, 6, 169);
+  background-color: rgb(2, 2, 2);
+  font-family: 'Gill Sans', 'Gill Sans MT';
+}
